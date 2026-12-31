@@ -3,6 +3,6 @@
   "ahk_version": "2.0.34",
   "published_at": "2026-12-31",
   "notes": "设置窗口四页签、托盘提示三档显示、修复「常规」页下拉框展开高度；修复手动「检查更新…」在关闭托盘提示时无反馈；含手动更新检测（阶段 2）。",
-  "exe_url": "https://github.com/xuedalei/myWorkTools-releases/releases/download/v1.2.1/AppHotkeys.exe",
+  "exe_url": "https://cdn.jsdelivr.net/gh/xuedalei/myWorkTools-releases@v1.2.1/AppHotkeys.exe",
   "page_url": "https://github.com/xuedalei/myWorkTools-releases/releases/latest"
 }
